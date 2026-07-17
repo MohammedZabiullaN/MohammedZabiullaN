@@ -1,4 +1,4 @@
-## Hi there 👋  I'm Mohammed Zabiulla
+## Hey 👋 I'm Mohammed Zabiulla
 
 ### Aspiring Data Analyst
 

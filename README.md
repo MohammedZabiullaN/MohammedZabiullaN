@@ -1,16 +1,58 @@
-## Hi there 👋
+## Hi there 👋  I'm Mohammed Zabiulla
 
-<!--
-**MohammedZabiullaN/MohammedZabiullaN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I enjoy transforming raw data into meaningful insights using data analytics and visualization tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.Sc. Computer Science & Mathematics
+- 📊 Data Analytics Trainee
+- 📍 Karnataka, India
+- 💼 Looking for Data Analyst Opportunities
+- 🌱 Currently learning Advanced SQL, Power BI and Python
+- 📈 Passionate about solving business problems using data
+
+---
+
+## 🛠 Skills
+
+### Data Analytics
+
+- Excel
+- SQL
+- Power BI
+- Tableau
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+### Databases
+
+- MySQL
+
+### Machine Learning
+
+- Scikit-Learn
+- K-Means Clustering
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+---
+
+## 📂 Featured Projects
+
+📊 Sales Performance Dashboard
+
+📈 HR Analytics Dashboard
+
+📉 Retail Sales Analysis using Python
+
+🗂 SQL Keyword Analysis
+
+📊 Tableau Netflix Dashboard
+
+🌍 Tableau COVID Dashboard
+

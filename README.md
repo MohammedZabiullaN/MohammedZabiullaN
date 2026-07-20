@@ -56,3 +56,12 @@ I enjoy transforming raw data into meaningful insights using data analytics and 
 
 🌍 Tableau COVID Dashboard
 
+## Certifications
+
+![Master Data Analytics Course – IIM Skills](data-analytics-master-course-with-ai.pdf)
+![AI & Machine Learning Internship – Excerpt Technologies Pvt. Ltd. (NASSCOM)](Ai&ML-IT-Desk.pdf)
+![Data Visualization: Empowering Business with Effective Insights – Tata Group (Forage)](Tata-certificate.pdf)
+![Data Analytics Virtual Experience Program – Deloitte (Forage)](Deloite-Certificate.pdf)
+![Data Science & Analytics – HP LIFE (HP Foundation)](HP-data-analytic-cert.pdf)
+
+
